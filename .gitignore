@@ -1,0 +1,18 @@
+﻿# Original ZAP reports containing unredacted session identifiers
+evidence/zap/zap-passive-report.html
+evidence/zap/zap-passive-report.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
